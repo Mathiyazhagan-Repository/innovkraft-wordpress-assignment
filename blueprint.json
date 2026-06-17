@@ -1,0 +1,18 @@
+{
+  "$schema": "https://playground.wordpress.net/blueprint-schema.json",
+  "preferredVersions": {
+    "php": "8.1",
+    "wp": "latest"
+  },
+  "landingPage": "/",
+  "steps": [
+    {
+      "step": "activateTheme",
+      "theme": "innovkraft-theme"
+    },
+    {
+      "step": "runPHP",
+      "code": "<?php require '/wordpress/wp-load.php'; update_option('blogname', 'Innovkraft Landing Page'); update_option('blogdescription', 'A premium, responsive landing page built with custom theme features.');"
+    }
+  ]
+}

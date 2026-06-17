@@ -1,0 +1,11 @@
+{
+  "name": "innovkraft-landing-page",
+  "version": "1.0.0",
+  "description": "WordPress landing page assignment for Innovkraft Inc.",
+  "scripts": {
+    "dev": "npx @wp-playground/cli@latest start"
+  },
+  "dependencies": {
+    "@wp-playground/cli": "^0.11.0"
+  }
+}
